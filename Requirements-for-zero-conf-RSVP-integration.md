@@ -5,7 +5,7 @@
 * Automatic post event survey about satisfaction and feedback
 * Waiting list prioritization based on points (+ for attended event, - for no shows, ...)
 ** This prioritization only applies if event is fully booked and event is configured that you can sign up until a deadline and only after that tickets will be given out
-*** This could be used in events where you know it will exceed your capacity (room or budget)
+** This could be used in events where you know it will exceed your capacity (room or budget)
  
 # Menu
 ## User
