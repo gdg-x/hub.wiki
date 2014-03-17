@@ -1,6 +1,8 @@
 # Short Term
 
 * Stabilize API Version 1
+ * Finish OAuth Support
+ * Finish SimpleApiKey support
 * Metrics
 
 # Long Term
