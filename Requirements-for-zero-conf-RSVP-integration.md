@@ -15,6 +15,17 @@ A user who is logged in shall have a menu point RSVPs to see all of his past and
 A lead shall have a manage RSVPs point where he can set the default settings for his chapter and customize the settings for each event from his chapter.
 
 # User stories
+* As a lead, I want to know how many pizza I have to order.
+* As a lead, I have to hand over a list of registered users to the security.
+* As a lead, I want to raffle a swag to the users that currently attend the event.
+* As a lead, I want to share the presentations of the event with the community.
+* As a lead, I want to thank the speakers after the event.
+* As a lead, I have to update the statistics at developer.google.com after the event.
+
+* As a user, I want to get a confirmation when I am registered for an event.
+* As a user, I want to get informed when my registration changes its state (from waiting -> confirmed)
+* As a user, I want to get a notification about an event two days before the event.
+* As a user, I want to send a message to all users that attended the event (during or after the event).
 
 # Configuration options
 * Max. attendees <int>
@@ -35,7 +46,7 @@ A lead shall have a manage RSVPs point where he can set the default settings for
 
 # Registration fields
 Those are saved to the logged in user account, email is handled confidential and not exposed to leads.
-Leads can contact trough hub which send a mail in the name of the logged in lead.
+Leads can contact through hub which send a mail in the name of the logged in lead.
 * Name (handle)
 * Full Name (required if conf set)
 * E-Mail (for reminder, post survey and raffles)
