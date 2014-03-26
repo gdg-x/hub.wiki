@@ -13,3 +13,5 @@ Steps:
 1. for each chapter get organizers (Chapter.organizers)
 1. for each organizer add permission (https://developers.google.com/drive/v2/reference/permissions/insert)
 1. As a result list number of users that have permission of this folder an a link to the folder
+
+* Currently, it is not possible to use G+ profile for adding permissions.
