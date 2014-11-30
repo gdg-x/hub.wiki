@@ -26,6 +26,7 @@ A lead shall have a manage RSVPs point where he can set the default settings for
 * As a user, I want to get informed when my registration changes its state (from waiting -> confirmed)
 * As a user, I want to get a notification about an event two days before the event.
 * As a user, I want to send a message to all users that attended the event (during or after the event).
+* As a user, I want to recognized veterans of the group.
 
 # Configuration options
 * Max. attendees <int>
