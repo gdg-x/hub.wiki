@@ -31,7 +31,7 @@ storage:
       enabled: true
 # Enable RBAC security
 security:
-   authorization: enabled
+   authorization: disabled
  ```
 
 6. **Create startup alias** for your terminal profile so that you can run `mongostart` and `mongostop` to manually start and stop the mongodb instance.
@@ -56,6 +56,20 @@ security:
 
 7. **Start MongoDB** by typing `mongostart` at the Terminal and hitting return (to stop, type `mongostop` and hit return).
 8. **Test that MongoDB** is running by visiting `http://localhost:28017/` in a web browser. You should see a dashboard summarizing the running instance.  Note: this is turned off by default, but we've enabled it in our shell profile with the --httpinterface flag in step 5.  This should be disabled for production environments.
+
+9. **Create Admin User** by entering `mongo` from the CLI. Then run the following command with your admin username and password:
+
+```
+use admin
+db.createUser(
+  {
+    user: "admin",
+    pwd: "adminPassword",
+    roles: [ { role: "userAdminAnyDatabase", db: "admin" } ]
+  }
+)
+```
+
 
 ## Homebrew
 
