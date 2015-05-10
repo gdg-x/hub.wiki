@@ -29,7 +29,7 @@
 
 6. **Create startup alias** for your terminal profile so that you can run `mongostart` and `mongostop` to manually start and stop the mongodb instance.
 
- At the Terminal, enter `sudo pico ~/.profile` and add the following to the end of the file. When done hit ctrl+x and save the file:
+ At the Terminal, enter `sudo pico ~/.bash_profile` and add the following to the end of the file. When done hit ctrl+x and save the file:
 
  ```
  alias mongostart="sudo mongod -f /opt/local/etc/mongodb/mongod.conf --httpinterface"
