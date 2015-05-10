@@ -11,20 +11,27 @@
  Enter the following if the file is blank and hit ctrl+x and save the file.
 
  ```
- # configuration file /opt/local/etc/mongodb/mongod.conf
-
- # Store data alongside MongoDB instead of the default, /data/db/
- dbpath = /opt/local/var/db/mongodb_data
-
- # Only accept local connections
- bind_ip = 127.0.0.1
-
- # Running as daemon
- fork = true
-
- # Take log
- logpath = /opt/local/var/log/mongodb/mongodb.log
- logappend = true
+ # configuration file /opt/local/etc/mongodb/mongod.conf Store data alongside MongoDB instead of the default, /data/db/
+storage:
+   dbPath: /opt/local/var/db/mongodb_data
+# Only accept local connections
+net:
+   bindIp: 127.0.0.1
+   port: 27017
+# Running as daemon
+processManagement:
+   fork: true
+# Take log
+systemLog:
+   destination: file
+   path: "/opt/local/var/log/mongodb/mongodb.log"
+   logAppend: true
+storage:
+   journal:
+      enabled: true
+# Enable RBAC security
+security:
+   authorization: enabled
  ```
 
 6. **Create startup alias** for your terminal profile so that you can run `mongostart` and `mongostop` to manually start and stop the mongodb instance.
