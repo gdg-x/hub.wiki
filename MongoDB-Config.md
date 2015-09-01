@@ -73,6 +73,8 @@ db.createUser(
 
 ## Homebrew
 
+See at http://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/
+
 # Linux
 
 ## Ubuntu
