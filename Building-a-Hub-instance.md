@@ -13,7 +13,7 @@
 - Install Node.js v0.12.x. Instructions [here](https://nodesource.com/blog/nodejs-v012-iojs-and-the-nodesource-linux-repositories).
 - Install npm via `sudo apt-get install npm`
 - Install bower and grunt-cli `sudo npm install bower grunt-cli -g`
-- Install the libraries needed by the PhantomJS Launcher `sudo apt-get install libfontconfig`
+- Install the libraries needed by the [PhantomJS Launcher](https://github.com/karma-runner/karma-phantomjs-launcher/issues/31) `sudo apt-get install libfontconfig`
 
 #### Hub Installation
 
