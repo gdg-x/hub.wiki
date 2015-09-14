@@ -25,5 +25,15 @@
 1. `bower install`
 1. `grunt`
 
+#### Hub Configuration
 
+1. Setup the keys in `lib/config/keys.js`
 
+#### Run the Hub
+
+1. Open Tmux `tmux`
+1. Setup iptables forwarding of port 80 to 3000 (should only be needed once for a new server). `npm configProd`
+1. Run the Hub `npm runScript startProd`
+1. Detach from Tmux `Ctrl-B` then `d`
+
+To get back into Tmux after detaching or a fresh login, `tmux a`.
