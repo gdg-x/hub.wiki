@@ -32,7 +32,7 @@
 #### Run the Hub
 
 1. Open Tmux `tmux`
-1. Setup iptables forwarding of port 80 to 3000 (should only be needed once for a new server). `npm configProd`
+1. Setup iptables forwarding of port 80 to 3000 (should only be needed once for a new server). `npm runScript configProd`
 1. Run the Hub `npm runScript startProd`
 1. Detach from Tmux `Ctrl-B` then `d`
 
